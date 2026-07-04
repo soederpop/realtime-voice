@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Luca Realtime Voice</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div id="stage" role="button" tabindex="0" aria-label="Tap to start">
+      <div id="orb" data-state="idle">
+        <span class="ring"></span>
+        <span class="glow"></span>
+      </div>
+      <p id="label">tap to start</p>
+      <p id="transcript" class="caption user"></p>
+      <p id="reply" class="caption assistant"></p>
+    </div>
+
+    <div id="pip" hidden>
+      <video id="cam" autoplay muted playsinline></video>
+      <span class="pip-label">CAMERA</span>
+    </div>
+
+    <footer>Powered by Luca · gemma-4 · whisper · kokoro</footer>
+
+    <script src="/main.js"></script>
+  </body>
+</html>

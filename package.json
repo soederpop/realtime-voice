@@ -1,0 +1,16 @@
+{
+  "name": "luca-realtime-voice",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "voice": "luca voice",
+    "doctor": "luca doctor",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@soederpop/luca": ">=0.1.2"
+  },
+  "luca": {
+    "aliases": ["realtime-voice", "voice", "voice app"]
+  }
+}

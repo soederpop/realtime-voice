@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "voice",
+      "runtimeExecutable": "luca",
+      "runtimeArgs": ["voice", "--port", "5200"],
+      "port": 5200
+    }
+  ]
+}
